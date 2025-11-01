@@ -1,0 +1,159 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  background-color: whitesmoke;
+  padding: 30px 50px;
+  align-items: center;
+
+}
+
+.header .logo h1{
+  color: #333;
+}
+.header .logo h1 span{
+  color: red;
+}
+/*.header .list{*/
+/*  margin-left: auto;*/
+/*}*/
+.header .list ul{
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+
+
+}
+.header .list ul li{
+
+  margin-left: 20px;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+  border-bottom: 2px solid transparent; /* Invisible line */
+  padding-bottom: 5px; /* Space for the line */
+  transition: all 0.3s ease;
+}
+.header .list ul li a{
+  color: black;
+  text-decoration: none;
+}
+.header .list ul li:hover a{
+  color: tomato;
+  border-bottom: 2px solid tomato;
+
+}
+/*.header .btn{*/
+/*  margin-left: 80px;*/
+
+/*}*/
+.header .btn button{
+  margin-right: 20px;
+  background-color: tomato;
+  border-radius: 30px;
+  padding: 10px;
+  border: none;
+  color: white;
+}
+hr {
+  border: none;
+  height: 1px;
+  background-color: #eee; /* Light gray color */
+}
+.hero{
+  display: flex;
+  width: 100%;
+  padding: 40px 50px;
+  margin-top: 60px;
+  min-height: 37vh;
+  justify-content: space-between;
+
+
+}
+.hero-content{
+  max-width: 600px;
+  margin-top: 180px;
+}
+.hero h2{
+  font-size: 36px;
+  font-family:  "Story Script", sans-serif;
+}
+.hero p{
+  font-size: 16px;
+}
+.hero .hero-image{
+  width: 40%;
+
+}
+.hero h2 hr{
+  border: none;
+  height: 1px;
+  background-color:#eee;
+}
+
+
+.hero .main,
+.hero .secondary {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  vertical-align: middle;
+  margin: 30px 0;
+}
+.hero  .main{
+   margin: 0 20px 0 0;
+ background-color: tomato;
+  border-radius: 30px;
+  padding: 10px;
+  border: none;
+  color: white;
+
+}
+.hero .secondary{
+  display: inline-flex;
+  background: transparent;
+  align-items: center;
+  border: none;
+  margin-left: 20px;
+  padding: 10px;
+
+}
+
+.hero  a{
+  text-decoration: none;
+  font-size: 15px;
+  color: #333;
+}
+.hero .secondary i{
+  margin-right: 10px;
+  font-size: 30px;
+  color: red;
+}
+.about{
+  background-color: floralwhite;
+  text-align: center;
+
+}
+.about h3{
+  color: #888888;
+  margin-top: 40px;
+  padding-top: 50px;
+  padding-bottom: 20px;
+
+}
+.about p{
+ font-family:  "Story Script", sans-serif;
+  font-size: 36px;
+  padding-bottom: 20px;
+}
+.about span{
+  color: tomato;
+  font-family:  "Story Script", sans-serif;
+}
+
